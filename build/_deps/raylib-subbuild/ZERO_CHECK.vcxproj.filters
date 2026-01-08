@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Projets\TestTechniqueRaylib\build\_deps\raylib-subbuild\CMakeFiles\0fb81d726d7b990222b7d58267c44f36\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{EC4BFF7C-9A66-3869-A452-19EDE10214B5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

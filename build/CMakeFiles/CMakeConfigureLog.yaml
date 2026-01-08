@@ -1,0 +1,463 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:233 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26100 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Version MSBuild 17.14.23+b0019275e pour .NET Framework
+      La g├®n├®ration a d├®marr├® 08/01/2026 11:55:58.
+      
+      Projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\3.28.1\\CompilerIdC\\CompilerIdC.vcxproj" sur le n┼ôud 1 (cibles par d├®faut).
+      PrepareForBuild:
+        Cr├®ation du r├®pertoire "Debug\\".
+        La sortie structur├®e est activ├®e. La mise en forme du compilateur diagnostics refl├¿te la hi├®rarchie des erreurs. Pour plus dÔÇÖinformations, consultez https://aka.ms/cpp/structured-output.
+        Cr├®ation du r├®pertoire "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        Cr├®ation de "Debug\\CompilerIdC.tlog\\unsuccessfulbuild", car "AlwaysCreate" a ├®t├® sp├®cifi├®.
+        Mise ├á jour de l'horodatage "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\3.28.1\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Suppression du fichier "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+        Mise ├á jour de l'horodatage "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      G├®n├®ration du projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\3.28.1\\CompilerIdC\\CompilerIdC.vcxproj" termin├®e (cibles par d├®faut).
+      
+      La g├®n├®ration a r├®ussi.
+          0 Avertissement(s)
+          0 Erreur(s)
+      
+      Temps ├®coul├® 00:00:02.30
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Projets/TestTechniqueRaylib/build/CMakeFiles/3.28.1/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Version MSBuild 17.14.23+b0019275e pour .NET Framework
+      La g├®n├®ration a d├®marr├® 08/01/2026 11:56:01.
+      
+      Projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\3.28.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" sur le n┼ôud 1 (cibles par d├®faut).
+      PrepareForBuild:
+        Cr├®ation du r├®pertoire "Debug\\".
+        La sortie structur├®e est activ├®e. La mise en forme du compilateur diagnostics refl├¿te la hi├®rarchie des erreurs. Pour plus dÔÇÖinformations, consultez https://aka.ms/cpp/structured-output.
+        Cr├®ation du r├®pertoire "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Cr├®ation de "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild", car "AlwaysCreate" a ├®t├® sp├®cifi├®.
+        Mise ├á jour de l'horodatage "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\3.28.1\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Suppression du fichier "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+        Mise ├á jour de l'horodatage "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      G├®n├®ration du projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\3.28.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" termin├®e (cibles par d├®faut).
+      
+      La g├®n├®ration a r├®ussi.
+          0 Avertissement(s)
+          0 Erreur(s)
+      
+      Temps ├®coul├® 00:00:01.34
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Projets/TestTechniqueRaylib/build/CMakeFiles/3.28.1/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-c7ryut"
+      binary: "C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-c7ryut"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-c7ryut'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_a9b13.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Version MSBuild 17.14.23+b0019275e pour .NET Framework
+        La g├®n├®ration a d├®marr├® 08/01/2026 11:56:03.
+        
+        Projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-c7ryut\\cmTC_a9b13.vcxproj" sur le n┼ôud 1 (cibles par d├®faut).
+        PrepareForBuild:
+          Cr├®ation du r├®pertoire "cmTC_a9b13.dir\\Debug\\".
+          La sortie structur├®e est activ├®e. La mise en forme du compilateur diagnostics refl├¿te la hi├®rarchie des erreurs. Pour plus dÔÇÖinformations, consultez https://aka.ms/cpp/structured-output.
+          Cr├®ation du r├®pertoire "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-c7ryut\\Debug\\".
+          Cr├®ation du r├®pertoire "cmTC_a9b13.dir\\Debug\\cmTC_a9b13.tlog\\".
+        InitializeBuildStatus:
+          Cr├®ation de "cmTC_a9b13.dir\\Debug\\cmTC_a9b13.tlog\\unsuccessfulbuild", car "AlwaysCreate" a ├®t├® sp├®cifi├®.
+          Mise ├á jour de l'horodatage "cmTC_a9b13.dir\\Debug\\cmTC_a9b13.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_a9b13.dir\\Debug\\\\" /Fd"cmTC_a9b13.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\nico_\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\cmake\\data\\share\\cmake-3.28\\Modules\\CMakeCCompilerABI.c"
+          Compilateur d'optimisation Microsoft (R) C/C++ version┬á19.44.35216 pour x64
+          Copyright (C) Microsoft Corporation. Tous droits r├®serv├®s.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_a9b13.dir\\Debug\\\\" /Fd"cmTC_a9b13.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\nico_\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\cmake\\data\\share\\cmake-3.28\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-c7ryut\\Debug\\cmTC_a9b13.exe" /INCREMENTAL /ILK:"cmTC_a9b13.dir\\Debug\\cmTC_a9b13.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-c7ryut/Debug/cmTC_a9b13.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-c7ryut/Debug/cmTC_a9b13.lib" /MACHINE:X64  /machine:x64 cmTC_a9b13.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_a9b13.vcxproj -> C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-c7ryut\\Debug\\cmTC_a9b13.exe
+        FinalizeBuildStatus:
+          Suppression du fichier "cmTC_a9b13.dir\\Debug\\cmTC_a9b13.tlog\\unsuccessfulbuild".
+          Mise ├á jour de l'horodatage "cmTC_a9b13.dir\\Debug\\cmTC_a9b13.tlog\\cmTC_a9b13.lastbuildstate".
+        G├®n├®ration du projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-c7ryut\\cmTC_a9b13.vcxproj" termin├®e (cibles par d├®faut).
+        
+        La g├®n├®ration a r├®ussi.
+            0 Avertissement(s)
+            0 Erreur(s)
+        
+        Temps ├®coul├® 00:00:01.21
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-wc3hca"
+      binary: "C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-wc3hca"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-wc3hca'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_61717.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Version MSBuild 17.14.23+b0019275e pour .NET Framework
+        La g├®n├®ration a d├®marr├® 08/01/2026 11:56:05.
+        
+        Projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wc3hca\\cmTC_61717.vcxproj" sur le n┼ôud 1 (cibles par d├®faut).
+        PrepareForBuild:
+          Cr├®ation du r├®pertoire "cmTC_61717.dir\\Debug\\".
+          La sortie structur├®e est activ├®e. La mise en forme du compilateur diagnostics refl├¿te la hi├®rarchie des erreurs. Pour plus dÔÇÖinformations, consultez https://aka.ms/cpp/structured-output.
+          Cr├®ation du r├®pertoire "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wc3hca\\Debug\\".
+          Cr├®ation du r├®pertoire "cmTC_61717.dir\\Debug\\cmTC_61717.tlog\\".
+        InitializeBuildStatus:
+          Cr├®ation de "cmTC_61717.dir\\Debug\\cmTC_61717.tlog\\unsuccessfulbuild", car "AlwaysCreate" a ├®t├® sp├®cifi├®.
+          Mise ├á jour de l'horodatage "cmTC_61717.dir\\Debug\\cmTC_61717.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_61717.dir\\Debug\\\\" /Fd"cmTC_61717.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Users\\nico_\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\cmake\\data\\share\\cmake-3.28\\Modules\\CMakeCXXCompilerABI.cpp"
+          Compilateur d'optimisation Microsoft (R) C/C++ version┬á19.44.35216 pour x64
+          Copyright (C) Microsoft Corporation. Tous droits r├®serv├®s.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_61717.dir\\Debug\\\\" /Fd"cmTC_61717.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Users\\nico_\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\cmake\\data\\share\\cmake-3.28\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wc3hca\\Debug\\cmTC_61717.exe" /INCREMENTAL /ILK:"cmTC_61717.dir\\Debug\\cmTC_61717.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-wc3hca/Debug/cmTC_61717.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-wc3hca/Debug/cmTC_61717.lib" /MACHINE:X64  /machine:x64 cmTC_61717.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_61717.vcxproj -> C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wc3hca\\Debug\\cmTC_61717.exe
+        FinalizeBuildStatus:
+          Suppression du fichier "cmTC_61717.dir\\Debug\\cmTC_61717.tlog\\unsuccessfulbuild".
+          Mise ├á jour de l'horodatage "cmTC_61717.dir\\Debug\\cmTC_61717.tlog\\cmTC_61717.lastbuildstate".
+        G├®n├®ration du projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wc3hca\\cmTC_61717.vcxproj" termin├®e (cibles par d├®faut).
+        
+        La g├®n├®ration a r├®ussi.
+            0 Avertissement(s)
+            0 Erreur(s)
+        
+        Temps ├®coul├® 00:00:01.30
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "build/_deps/raylib-src/cmake/AddIfFlagCompiles.cmake:3 (CHECK_C_COMPILER_FLAG)"
+      - "build/_deps/raylib-src/cmake/CompilerFlags.cmake:5 (add_if_flag_compiles)"
+      - "build/_deps/raylib-src/CMakeLists.txt:34 (include)"
+    checks:
+      - "Performing Test COMPILER_HAS_THOSE_TOGGLES"
+    directories:
+      source: "C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-5l66un"
+      binary: "C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-5l66un"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/cmake"
+    buildResult:
+      variable: "COMPILER_HAS_THOSE_TOGGLES"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-5l66un'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_68b2e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Version MSBuild 17.14.23+b0019275e pour .NET Framework
+        La g├®n├®ration a d├®marr├® 08/01/2026 11:56:31.
+        
+        Projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5l66un\\cmTC_68b2e.vcxproj" sur le n┼ôud 1 (cibles par d├®faut).
+        PrepareForBuild:
+          Cr├®ation du r├®pertoire "cmTC_68b2e.dir\\Debug\\".
+          La sortie structur├®e est activ├®e. La mise en forme du compilateur diagnostics refl├¿te la hi├®rarchie des erreurs. Pour plus dÔÇÖinformations, consultez https://aka.ms/cpp/structured-output.
+          Cr├®ation du r├®pertoire "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5l66un\\Debug\\".
+          Cr├®ation du r├®pertoire "cmTC_68b2e.dir\\Debug\\cmTC_68b2e.tlog\\".
+        InitializeBuildStatus:
+          Cr├®ation de "cmTC_68b2e.dir\\Debug\\cmTC_68b2e.tlog\\unsuccessfulbuild", car "AlwaysCreate" a ├®t├® sp├®cifi├®.
+          Mise ├á jour de l'horodatage "cmTC_68b2e.dir\\Debug\\cmTC_68b2e.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D COMPILER_HAS_THOSE_TOGGLES /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_68b2e.dir\\Debug\\\\" /Fd"cmTC_68b2e.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue  -Werror=pointer-arith "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5l66un\\src.c"
+          Compilateur d'optimisation Microsoft (R) C/C++ version┬á19.44.35216 pour x64
+          Copyright (C) Microsoft Corporation. Tous droits r├®serv├®s.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D COMPILER_HAS_THOSE_TOGGLES /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_68b2e.dir\\Debug\\\\" /Fd"cmTC_68b2e.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue  -Werror=pointer-arith "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5l66un\\src.c"
+        cl : ligne de commande  error D8021: argument num├®rique non valide '/Werror=pointer-arith' [C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5l66un\\cmTC_68b2e.vcxproj]
+        G├®n├®ration du projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5l66un\\cmTC_68b2e.vcxproj" termin├®e (cibles par d├®faut) -- ├ëCHEC.
+        
+        ├ëCHEC de la build.
+        
+        "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5l66un\\cmTC_68b2e.vcxproj" (cible par d├®faut) (1) ->
+        (ClCompile cible) -> 
+          cl : ligne de commande  error D8021: argument num├®rique non valide '/Werror=pointer-arith' [C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5l66un\\cmTC_68b2e.vcxproj]
+        
+            0 Avertissement(s)
+            1 Erreur(s)
+        
+        Temps ├®coul├® 00:00:00.51
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "build/_deps/raylib-src/src/external/glfw/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-95ulyn"
+      binary: "C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-95ulyn"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/cmake;C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/src/external/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-95ulyn'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_bc3fc.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Version MSBuild 17.14.23+b0019275e pour .NET Framework
+        La g├®n├®ration a d├®marr├® 08/01/2026 11:56:32.
+        
+        Projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ulyn\\cmTC_bc3fc.vcxproj" sur le n┼ôud 1 (cibles par d├®faut).
+        PrepareForBuild:
+          Cr├®ation du r├®pertoire "cmTC_bc3fc.dir\\Debug\\".
+          La sortie structur├®e est activ├®e. La mise en forme du compilateur diagnostics refl├¿te la hi├®rarchie des erreurs. Pour plus dÔÇÖinformations, consultez https://aka.ms/cpp/structured-output.
+          Cr├®ation du r├®pertoire "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ulyn\\Debug\\".
+          Cr├®ation du r├®pertoire "cmTC_bc3fc.dir\\Debug\\cmTC_bc3fc.tlog\\".
+        InitializeBuildStatus:
+          Cr├®ation de "cmTC_bc3fc.dir\\Debug\\cmTC_bc3fc.tlog\\unsuccessfulbuild", car "AlwaysCreate" a ├®t├® sp├®cifi├®.
+          Mise ├á jour de l'horodatage "cmTC_bc3fc.dir\\Debug\\cmTC_bc3fc.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_bc3fc.dir\\Debug\\\\" /Fd"cmTC_bc3fc.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ulyn\\src.c"
+          Compilateur d'optimisation Microsoft (R) C/C++ version┬á19.44.35216 pour x64
+          Copyright (C) Microsoft Corporation. Tous droits r├®serv├®s.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_bc3fc.dir\\Debug\\\\" /Fd"cmTC_bc3fc.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ulyn\\src.c"
+          src.c
+        C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ulyn\\src.c(1,10): error C1083: Impossible d'ouvrir le fichier include┬á: 'pthread.h'┬á: No such file or directory [C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ulyn\\cmTC_bc3fc.vcxproj]
+        G├®n├®ration du projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ulyn\\cmTC_bc3fc.vcxproj" termin├®e (cibles par d├®faut) -- ├ëCHEC.
+        
+        ├ëCHEC de la build.
+        
+        "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ulyn\\cmTC_bc3fc.vcxproj" (cible par d├®faut) (1) ->
+        (ClCompile cible) -> 
+          C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ulyn\\src.c(1,10): error C1083: Impossible d'ouvrir le fichier include┬á: 'pthread.h'┬á: No such file or directory [C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ulyn\\cmTC_bc3fc.vcxproj]
+        
+            0 Avertissement(s)
+            1 Erreur(s)
+        
+        Temps ├®coul├® 00:00:00.65
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/FindThreads.cmake:175 (_threads_check_lib)"
+      - "build/_deps/raylib-src/src/external/glfw/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-xzwyrm"
+      binary: "C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-xzwyrm"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/cmake;C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/src/external/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-xzwyrm'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f6162.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Version MSBuild 17.14.23+b0019275e pour .NET Framework
+        La g├®n├®ration a d├®marr├® 08/01/2026 11:56:33.
+        
+        Projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xzwyrm\\cmTC_f6162.vcxproj" sur le n┼ôud 1 (cibles par d├®faut).
+        PrepareForBuild:
+          Cr├®ation du r├®pertoire "cmTC_f6162.dir\\Debug\\".
+          La sortie structur├®e est activ├®e. La mise en forme du compilateur diagnostics refl├¿te la hi├®rarchie des erreurs. Pour plus dÔÇÖinformations, consultez https://aka.ms/cpp/structured-output.
+          Cr├®ation du r├®pertoire "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xzwyrm\\Debug\\".
+          Cr├®ation du r├®pertoire "cmTC_f6162.dir\\Debug\\cmTC_f6162.tlog\\".
+        InitializeBuildStatus:
+          Cr├®ation de "cmTC_f6162.dir\\Debug\\cmTC_f6162.tlog\\unsuccessfulbuild", car "AlwaysCreate" a ├®t├® sp├®cifi├®.
+          Mise ├á jour de l'horodatage "cmTC_f6162.dir\\Debug\\cmTC_f6162.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_f6162.dir\\Debug\\\\" /Fd"cmTC_f6162.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xzwyrm\\CheckFunctionExists.c"
+          Compilateur d'optimisation Microsoft (R) C/C++ version┬á19.44.35216 pour x64
+          Copyright (C) Microsoft Corporation. Tous droits r├®serv├®s.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_f6162.dir\\Debug\\\\" /Fd"cmTC_f6162.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xzwyrm\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xzwyrm\\Debug\\cmTC_f6162.exe" /INCREMENTAL /ILK:"cmTC_f6162.dir\\Debug\\cmTC_f6162.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-xzwyrm/Debug/cmTC_f6162.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-xzwyrm/Debug/cmTC_f6162.lib" /MACHINE:X64  /machine:x64 cmTC_f6162.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: impossible d'ouvrir le fichier 'pthreads.lib' [C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xzwyrm\\cmTC_f6162.vcxproj]
+        G├®n├®ration du projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xzwyrm\\cmTC_f6162.vcxproj" termin├®e (cibles par d├®faut) -- ├ëCHEC.
+        
+        ├ëCHEC de la build.
+        
+        "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xzwyrm\\cmTC_f6162.vcxproj" (cible par d├®faut) (1) ->
+        (Link cible) -> 
+          LINK : fatal error LNK1104: impossible d'ouvrir le fichier 'pthreads.lib' [C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xzwyrm\\cmTC_f6162.vcxproj]
+        
+            0 Avertissement(s)
+            1 Erreur(s)
+        
+        Temps ├®coul├® 00:00:00.95
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/FindThreads.cmake:176 (_threads_check_lib)"
+      - "build/_deps/raylib-src/src/external/glfw/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-qx0g7l"
+      binary: "C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-qx0g7l"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/cmake;C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/src/external/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-qx0g7l'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_db3e7.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Version MSBuild 17.14.23+b0019275e pour .NET Framework
+        La g├®n├®ration a d├®marr├® 08/01/2026 11:56:34.
+        
+        Projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qx0g7l\\cmTC_db3e7.vcxproj" sur le n┼ôud 1 (cibles par d├®faut).
+        PrepareForBuild:
+          Cr├®ation du r├®pertoire "cmTC_db3e7.dir\\Debug\\".
+          La sortie structur├®e est activ├®e. La mise en forme du compilateur diagnostics refl├¿te la hi├®rarchie des erreurs. Pour plus dÔÇÖinformations, consultez https://aka.ms/cpp/structured-output.
+          Cr├®ation du r├®pertoire "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qx0g7l\\Debug\\".
+          Cr├®ation du r├®pertoire "cmTC_db3e7.dir\\Debug\\cmTC_db3e7.tlog\\".
+        InitializeBuildStatus:
+          Cr├®ation de "cmTC_db3e7.dir\\Debug\\cmTC_db3e7.tlog\\unsuccessfulbuild", car "AlwaysCreate" a ├®t├® sp├®cifi├®.
+          Mise ├á jour de l'horodatage "cmTC_db3e7.dir\\Debug\\cmTC_db3e7.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_db3e7.dir\\Debug\\\\" /Fd"cmTC_db3e7.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qx0g7l\\CheckFunctionExists.c"
+          Compilateur d'optimisation Microsoft (R) C/C++ version┬á19.44.35216 pour x64
+          Copyright (C) Microsoft Corporation. Tous droits r├®serv├®s.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_db3e7.dir\\Debug\\\\" /Fd"cmTC_db3e7.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qx0g7l\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qx0g7l\\Debug\\cmTC_db3e7.exe" /INCREMENTAL /ILK:"cmTC_db3e7.dir\\Debug\\cmTC_db3e7.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-qx0g7l/Debug/cmTC_db3e7.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Projets/TestTechniqueRaylib/build/CMakeFiles/CMakeScratch/TryCompile-qx0g7l/Debug/cmTC_db3e7.lib" /MACHINE:X64  /machine:x64 cmTC_db3e7.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: impossible d'ouvrir le fichier 'pthread.lib' [C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qx0g7l\\cmTC_db3e7.vcxproj]
+        G├®n├®ration du projet "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qx0g7l\\cmTC_db3e7.vcxproj" termin├®e (cibles par d├®faut) -- ├ëCHEC.
+        
+        ├ëCHEC de la build.
+        
+        "C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qx0g7l\\cmTC_db3e7.vcxproj" (cible par d├®faut) (1) ->
+        (Link cible) -> 
+          LINK : fatal error LNK1104: impossible d'ouvrir le fichier 'pthread.lib' [C:\\Projets\\TestTechniqueRaylib\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qx0g7l\\cmTC_db3e7.vcxproj]
+        
+            0 Avertissement(s)
+            1 Erreur(s)
+        
+        Temps ├®coul├® 00:00:00.90
+        
+      exitCode: 1
+...

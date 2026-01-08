@@ -1,0 +1,10 @@
+^C:\PROJETS\TESTTECHNIQUERAYLIB\BUILD\_DEPS\RAYLIB-SUBBUILD\CMAKEFILES\0FB81D726D7B990222B7D58267C44F36\GENERATE.STAMP.RULE
+setlocal
+C:\Users\nico_\AppData\Local\Programs\Python\Python310\Lib\site-packages\cmake\data\bin\cmake.exe -SC:/Projets/TestTechniqueRaylib/build/_deps/raylib-subbuild -BC:/Projets/TestTechniqueRaylib/build/_deps/raylib-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Projets/TestTechniqueRaylib/build/_deps/raylib-subbuild/raylib-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,19 @@
+# CMake generation dependency list for this directory.
+C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/cmake/CompileDefinitions.cmake
+C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/cmake/GlfwImport.cmake
+C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/cmake/InstallConfigurations.cmake
+C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/cmake/JoinPaths.cmake
+C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/cmake/LibraryConfigurations.cmake
+C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/cmake/LibraryPathToLinkerFlags.cmake
+C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/cmake/PackConfigurations.cmake
+C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/cmake/PopulateConfigVariablesLocally.cmake
+C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/cmake/raylib-config-version.cmake
+C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/raylib.pc.in
+C:/Projets/TestTechniqueRaylib/build/_deps/raylib-src/src/CMakeLists.txt
+C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CPack.cmake
+C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/CPackComponent.cmake
+C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/FindOpenGL.cmake
+C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake
+C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/FindPackageMessage.cmake
+C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Modules/GNUInstallDirs.cmake
+C:/Users/nico_/AppData/Local/Programs/Python/Python310/Lib/site-packages/cmake/data/share/cmake-3.28/Templates/CPackConfig.cmake.in
