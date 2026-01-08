@@ -17,4 +17,5 @@ private:
     float speed;
     float width;
     float height;
+    Texture2D texture;
 };

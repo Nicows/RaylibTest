@@ -7,6 +7,7 @@ Player::Player(float x, float y) {
     speed = 300.0f;
     width = 32.0f;
     height = 32.0f;
+    texture = LoadTexture("raylib-cpp-master/newAssetPack/001.png");
 }
 
 void Player::Update(float deltaTime) {
@@ -27,7 +28,7 @@ void Player::Update(float deltaTime) {
 }
 
 void Player::Draw() {
-    DrawRectangle((int)position.x, (int)position.y, (int)width, (int)height, MAGENTA);
+    DrawTexture(texture, (int)position.x, (int)position.y, WHITE);
 }
 
 Rectangle Player::GetCollisionRect() const {
